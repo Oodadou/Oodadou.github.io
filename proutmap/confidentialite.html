@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Prout Map</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#FFF8EC; --text:#3B2A1A; --muted:#8A7A66; --green-dark:#4E8A22; --border:#EADFCB; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,Roboto,"Segoe UI",sans-serif; line-height:1.6; }
+  main { max-width:680px; margin:0 auto; padding:32px 22px 48px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:28px 0 8px; color:var(--green-dark); }
+  .date { color:var(--muted); margin:0 0 20px; }
+  ul { padding-left:22px; }
+  a { color:var(--green-dark); }
+  .box { background:#fff; border:1px solid var(--border); border-radius:14px; padding:14px 18px; }
+  footer { margin-top:36px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité — Prout Map</h1>
+<p class="date">Dernière mise à jour : 26 novembre 2026</p>
+
+<p>Prout Map est éditée par <b>Oodadou</b> (développeur indépendant). Contact : <a href="mailto:admin.proutmap@gmail.com">admin.proutmap@gmail.com</a>.</p>
+
+<h2>Données collectées</h2>
+<ul>
+  <li><b>Compte</b> : identifiant fourni par Google (ou Apple), nom affiché, adresse e-mail transmise par le fournisseur.</li>
+  <li><b>Prouts</b> : position GPS au moment de l'enregistrement, date, type, notes de 1 à 5, texte libre facultatif, nom ou compte de la « victime » éventuelle.</li>
+  <li><b>Social</b> : liste d'amis, ligues rejointes.</li>
+  <li><b>Notifications</b> : jeton technique de notification de ton appareil.</li>
+  <li><b>Notifications dans l'appli</b> : la liste des événements qui te concernent (demandes d'ami, invitations de ligue, « on t'a pété dessus », sons reçus, prouts de tes amis si tu as activé cette option). Les notifications lues sont effacées au bout de 60 jours.</li>
+  <li><b>Codes d'invitation</b> : les codes que tu crées pour inviter un ami (valables 7 jours, une seule fois).</li>
+  <li><b>Sons envoyés à un ami</b> : le fichier audio, son nom, l'expéditeur et le destinataire (voir « Sons perso »).</li>
+</ul>
+<p>La position n'est lue <b>que</b> quand tu enregistres un prout, ouvres la carte ou utilises le détecteur. Aucun suivi en arrière-plan.</p>
+
+<h2>Mes lieux</h2>
+<p>Les lieux que tu enregistres (Maison, Boulot…) restent <b>uniquement sur ton téléphone</b>. Ils ne sont jamais envoyés au serveur ni montrés à tes amis.</p>
+
+<h2>Micro (détecteur de prouts)</h2>
+<p>Le micro n'est utilisé <b>que</b> si tu lances le détecteur, et seulement tant que son écran est ouvert. Si tu actives l'option « Détecteur toujours actif » (désactivée par défaut, onglet Moi), le micro écoute aussi tant qu'un onglet de l'appli est affiché à l'écran, avec un indicateur 🔴🎙️ visible ; il se coupe dès que tu quittes l'appli ou que l'écran s'éteint. Le son est analysé en direct sur ton téléphone (niveau sonore et part de graves) : il n'est <b>jamais enregistré, conservé ni envoyé</b>.</p>
+<p>Pendant un compte à rebours, l'appli demande au serveur s'il y a eu un prout déclaré à moins de 50 m dans les 2 dernières minutes. Le serveur répond seulement « oui » ou « non », sans nom ni position de qui que ce soit.</p>
+
+<h2>Sons perso (Bande son)</h2>
+<p>Les sons que tu enregistres ou importes restent <b>sur ton téléphone</b>. Ils n'en sortent que si <b>tu</b> choisis de les envoyer :</p>
+<ul>
+  <li><b>À un ami de l'appli</b> (« Envoyer à un ami de l'appli ») : le fichier est déposé sur le serveur, dans un espace privé que seuls toi et cet ami pouvez lire. Il est <b>effacé du serveur dès que ton ami le garde ou le refuse</b>, et au plus tard 30 jours après l'envoi. S'il le garde, le son est copié sur son téléphone.</li>
+  <li><b>Par WhatsApp, SMS…</b> : le fichier part par l'application que tu choisis ; le serveur de Prout Map n'est pas utilisé.</li>
+</ul>
+<p>Le bouton « Sauvegarder » (onglet Moi) crée un fichier contenant tes sons, tes lieux et les réglages du détecteur. Il n'est envoyé qu'à l'endroit que <b>tu</b> choisis et n'est jamais transmis au serveur de Prout Map.</p>
+
+<h2>Utilisation</h2>
+<p>Ces données servent uniquement à faire fonctionner l'appli : afficher la carte, les statistiques, les classements et prévenir un ami quand tu lui « pètes dessus ». Pas de publicité, pas de revente, pas de partage avec des tiers à des fins commerciales.</p>
+
+<h2>Qui voit quoi</h2>
+<ul>
+  <li>Tes prouts sont visibles par toi et par tes amis acceptés.</li>
+  <li>Un prout lâché « sur » un ami est visible par cet ami.</li>
+  <li>Dans une ligue, les autres membres voient ton pseudo et ton <b>nombre</b> de prouts, pas leur position.</li>
+  <li>Un son que tu envoies à un ami n'est accessible qu'à toi et à cet ami.</li>
+</ul>
+
+<h2>Hébergement et sécurité</h2>
+<p>Données hébergées par Supabase (région Union européenne, Irlande). Les échanges sont chiffrés (HTTPS). Notifications transmises via le service d'Expo et Google / Apple.</p>
+
+<h2 id="suppression">Supprimer ton compte et tes données</h2>
+<div class="box">
+  <p><b>Depuis l'appli</b> : onglet <b>Moi</b> → <b>Supprimer mon compte</b>. Ton compte et toutes tes données sur le serveur (profil, prouts, amis, ligues, sons envoyés ou reçus en attente) sont effacés immédiatement et définitivement.</p>
+  <p><b>Sans l'appli</b> : écris à <a href="mailto:admin.proutmap@gmail.com?subject=Suppression%20de%20compte%20Prout%20Map">admin.proutmap@gmail.com</a> avec l'adresse e-mail de ton compte Google. La suppression est faite sous 30 jours maximum.</p>
+  <p>Aucune donnée n'est conservée après la suppression. Les lieux et sons restés sur ton téléphone disparaissent quand tu désinstalles l'appli.</p>
+</div>
+
+<h2>Durée de conservation</h2>
+<p>Les données sont conservées tant que ton compte existe, puis effacées comme indiqué ci-dessus.</p>
+
+<h2>Tes droits (RGPD)</h2>
+<p>Accès, rectification, effacement, portabilité, opposition : écris à <a href="mailto:admin.proutmap@gmail.com">admin.proutmap@gmail.com</a>. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+
+<h2>Enfants</h2>
+<p>Prout Map ne s'adresse pas aux enfants de moins de 13 ans.</p>
+
+<footer><a href="./">← Prout Map</a></footer>
+</main>
+</body>
+</html>
